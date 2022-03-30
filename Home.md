@@ -1,3 +1,3 @@
 ## Welcome to the wikitest wiki!
 
-blablabla [Der Issue](../../issues/1)
+blablabla [Der Issue](../issues/1)
